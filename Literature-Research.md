@@ -1,4 +1,3 @@
-LITERATURE RESEARCH OF PROJECT
 
 To exact working of system, Search by Question need several answer extraction techniques. At a high abstraction levels, different answers could be described in a general way. Answers are found by first searching latent or hidden information both on the question and on the answer sentence, and then they identify them by some kind of structure matching.
 
