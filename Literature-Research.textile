@@ -1,7 +1,10 @@
 
      To exact working of system, Search by Question need several answer extraction techniques. At a high abstraction levels, different answers could be described in a general way. Answers are found by first searching latent or hidden information both on the question and on the answer sentence, and then they identify them by some kind of structure matching.
+
       We need to focus 3 points to better undertanding of process: Identifiyng useful information for extracting answer, Structural Information Extraction and Representation, Models for combining multiple sources of information in answer scoring.
+
      To analyze first of steps, let have a look systems that is designed early for search by question.TREC systems focus on sweating surface text information by both hand-crafting patterns and automatically acquiring surface text patterns[5]. There are shortcomings of this way. First, manually constructed surface patterns often give succesfully precision but poor recall. Although automatic learning of them address this issue[6] ,low recall is identified as the cause of bad performance in many pattern based approaches[7]. Solution is that combine patterns with other statistical methods. Another source of information is named entity (NE). The idea of named entity is  that factoid questions fall into a lot of  distinctive types, such as “object”, “location”, “person”, “date” etc. We can recognize the question type correctly thanks to this source of information, then the posible answer nominee can be limited down to a few NE types that correspond to the question type. 
+
 
     For the second step, we can say that exclusively newly have we launced seeing work indicating signiﬁcant performance gains using syntax in replication issue. Most early test that tried to introduce in syntactic or semantic features to IR and QA displayed minor efficiently gain, and often resulted in performance corruption. Commit that one should use syntactic relations selectively just when it is advantageous. In their paper, they identiﬁed two speciﬁc linguistic phenomena, namely “semantic symmetry” and “ambiguous modiﬁcation”, and reproduced ternary phrased such as “bird crop snake” and “largest adjmod planet” from addiction parse trees. On a small hand-selected test set that occur of 16 questions, they indicated that using ternary statements for semantic indexing and matching achieved a sensitive of 0.84 ± 0.11 while keyword based matching achieved only 0.29 ± 0.11 in precision. Another case of selectively using syntactic features is the work. In this work, six syntactically drived heuristic elemets were used:
 
@@ -17,9 +20,12 @@ Li (2003) tried these factors on the TREC-9 questions, and indicated  a 7.8% dev
 3.	Subject-Verb/Verb-Object: a property that activates when the answer entrant is the subject or object of a non-stopword verb
 A much parallel set of linguistic property were likewise used in for deﬁnitional QA
 
+
      Finally, nearly all search by question systems use proof from multiple sources to decide what the best answer is for a given question. Therefore, we have to define some model or some scoring function to unite different sources of proof. It is inevitably.
 
+
      To sum up, All these are act from earlier simple models that do not explore much of the syntactic or semantic structural information to recent that evaluate question and answer similarities based on dependency structures and maximumentropy models to automatically learn weights to unite multiple sources of information
+
 
 REFERENCES
 [1] Shen, Dan and Dietrich Klakow. 2006. Exploring correlation of dependency relation paths for answer extraction. In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the Association for Computational Linguistics (COLING-ACL), Sydney, Australia, July.
