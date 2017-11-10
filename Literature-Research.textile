@@ -19,7 +19,7 @@ Li (2003) tried these factors on the TREC-9 questions, and indicated  a 7.8% dev
 3.	Subject-Verb/Verb-Object: a property that activates when the answer entrant is the subject or object of a non-stopword verb
 A much parallel set of linguistic property were likewise used in for deﬁnitional QA
 
-Finally, nearly all search by question systems use proof from multiple sources to decide what the best answer is for a given question. Therefore, we have to define some model or some scoring function to unite different sources of proof. It is inevitably.
+For final step, nearly all search by question systems use proof from multiple sources to decide what the best answer is for a given question. Therefore, we have to define some model or some scoring function to unite different sources of proof. It is inevitably.
 
 To sum up, All these are act from earlier simple models that do not explore much of the syntactic or semantic structural information to recent that evaluate question and answer similarities based on dependency structures and maximumentropy models to automatically learn weights to unite multiple sources of information
 
