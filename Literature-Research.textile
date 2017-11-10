@@ -17,6 +17,7 @@
 3.	Subject-Verb/Verb-Object: a property that activates when the answer entrant is the subject or object of a non-
         stopword verb
       A much parallel set of linguistic property were likewise used in (Peng et al. 2005) for deﬁnitional QA.
+Tos um up,We examined a diversity of techniques in response extraction for factoid question answering. We have seen a motion from earlier basic models that do not discover many of the syntactic or semantic consturactive  knowledge to more a latest models to more last models that measures question and answer similarities situated  on dependency constructions and uses maximumentropy models to spontaneously  ascertain weights to combine multiple sources of info. The models that stream QA regime employ for ﬁnding constructive  matching have kept somewhat ad-hoc. Clever models and ways of using syntactic and semantic knowledge in reply issue are over  open to coming investigation.
 
 References
 
