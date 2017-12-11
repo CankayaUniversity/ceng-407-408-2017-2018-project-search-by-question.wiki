@@ -177,7 +177,7 @@ Software Requirements Specification
 <p>•	If user use 5W 1H(how,who,what,where,when,why) question type, user will obtain a answering centences.</p>
 <p> •	The question could consist of maximum 160 characters.</p>
 <p> •	User can ask the question only in English. </p>
-<p> •	More than one questions could not be asked at the same time </p>
+<p> •	More than one questions could not be asked at the same time. </p>
 
 <h3>6.3.Adaptability</h3>
 
