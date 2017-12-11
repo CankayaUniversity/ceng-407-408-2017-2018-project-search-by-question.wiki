@@ -138,7 +138,7 @@ Software Requirements Specification
 <p>•	Copy Answer.</p>
 
 
-<p><b>Diagram/b></p>
+<p><b>Diagram</b></p>
 <p><a href="https://imgbb.com/"><img src="https://image.ibb.co/gzd8sw/3.png" alt="3" border="0"></a></p> 
 <p><i>Figure 3 Assistant Tools  Use Cases for Searching and happy user </i>😊</p>
 <p><b>Brief Description:</b></p>
