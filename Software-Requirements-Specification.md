@@ -111,7 +111,7 @@ Software Requirements Specification
            <h2>3. External Interface Requirements</h2>
 
 <h3>3.1. User Interfaces</h3>
-<p>The user interface will be worked on any operating system, the user interface will be worked on web-based systems. In addition to this,help button,shortcut key,standarts for fonts,images,color chemes and message display convention.</p>
+<p>The user interface will be worked on web-based systems. In addition to this, there are help button,shortcut key,standarts for fonts,images,color chemes and message display convention. After asking question, the system processes states in section 2, then lists the possible answers to user. </p>
 
  <h3>3.2. Hardware interfaces</h3>
 
@@ -119,7 +119,7 @@ Software Requirements Specification
 
 <h3>3.3. Software interfaces</h3>
 
-<p>The proje needs to run a web space to Access any users,this proje need any web browser such as Google Chrome,Internet Explorer,Mozilla Firefox…In addition to this, the proje needs to analysis some sentences so the system will take to pieces user’s question thanks to IBM Watson Library.In addition to this,The system need a database to take some information.</p>
+<p>The project needs to run a web space to Access any users,and it needs any web browser such as Google Chrome,Internet Explorer,Mozilla Firefox etc. Moreover, the project needs to analysis some sentences so the system will take to pieces user’s question thanks to IBM Watson Library. Furthermore, the system need a database to take some information.</p>
 
 <h3>3.4.Communications interfaces</h3>
 
@@ -175,11 +175,13 @@ Software Requirements Specification
 <h3>6.2.Usability</h3>
 
 <p>•	If user use 5W 1H(how,who,what,where,when,why) question type, user will obtain a answering centences.</p>
-
+<p> •	The question could consist of maximum 160 characters.</p>
+<p> •	User can ask the question only in English. </p>
+<p> •	More than one questions could not be asked at the same time </p>
 
 <h3>6.3.Adaptability</h3>
 
-<p>•	Questions and answers should accommodate to desired format like 5W1H format.</p>
+<p>•	Questions and answers should accommodate to desired format like 5W1H format in English.</p>
 
 
 
