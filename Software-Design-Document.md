@@ -113,30 +113,24 @@ Software Design Document
 <p><b>2.1.2. How Watson Learns?</b></p>
          <p>When Watson goes to work in a particular field it learns the language, the jargon, and the mode of thought of that domain. Take the term cancer for instance, there are many different types of cancer and each type has different symptoms and treatment. However, those symptoms can also be associated with diseases other than cancer. Treatments can have side effects and affect people differently depending on many factors. Watson evaluate standard of care practices thousands of pages of literature that capture the the best science in the field and from all of that Watson identifies the therapies that offer the best choices for the doctor to consider in their treatment of the patient. With the guidance of human experts Watson collects the knowledge required to have literacy in a particular domain what is called a corpus of knowledge. Collecting a corpus starts with loading the relevant body of literature into Watson. Building the corpus also requires some human intervention to call through the information and discard anything that is out of date poorly regarded or immaterial to the problem domain. Next, the data is pre processed by Watson. Building indices and other metadata that make working with that content more efficient is known as ingestion, at this time Watson may also create a knowledge graph to assist in answering more precise questions.</p> 
 
-      <h2>3.SEARCH BY QUESTION INTERFACE</h2>
-	<p>We added the Functional Requirements which is determined SRS(Software Requirements Specification)  to design Search By Question Demo. We are designed interface to users.Users shall use this interface and Users effectively will benefit this system effice.Firstly, We added Virtual Keyboard for users that use effectively this system.User can reach keyboard on the screen.Following Sytem Interface Show the some usefull tools.In addition to this You can find answers of your questions with search by question after this, System finds appropriate results as rules of 5W 1H.</p>
+<h2>3.SEARCH BY QUESTION INTERFACE</h2>
+<p>We added the Functional Requirements which is determined SRS(Software Requirements Specification)  to design Search By Question Demo. We are designed interface to users.Users shall use this interface and Users effectively will benefit this system effice.Firstly, We added Virtual Keyboard for users that use effectively this system.User can reach keyboard on the screen.Following Sytem Interface Show the some usefull tools.In addition to this You can find answers of your questions with search by question after this, System finds appropriate results as rules of 5W 1H.</p>
 
 
 
- <p><a href="https://ibb.co/g5BrNG"><img src="https://thumb.ibb.co/g5BrNG/Whats_App_Image_2018_01_01_at_13_51_18.jpg" alt="Whats_App_Image_2018_01_01_at_13_51_18" border="0"></a> </p>
-                              <p><i> Figure-2: Search By Question Interface to search answers</i></p>
+ <p><a href="https://ibb.co/g5BrNG"><img src="https://preview.ibb.co/j3e0Gb/Whats_App_Image_2018_01_01_at_13_51_18.jpg" alt="Whats_App_Image_2018_01_01_at_13_51_18" border="0"></a></p>
+<p><i> Figure-2: Search By Question Interface to search answers</i></p>
 
 	<p>User will find the answer which as question after this,if user need to see the source,user can click “Go to source of answer”  and user can see the another source fort he answer.Following Figure Show the question’s answer and other click button which is “Find all releated sources” that if user need to see another source,user can click this button or link and User can see the diffrent sources.</p>
- 
-	 <p><a href="https://ibb.co/bLSWNG"><img src="https://thumb.ibb.co/bLSWNG/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></p>
+<p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
                                <p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
 
 	<p>If user click the “Go to source of answer” button,System Orient related page after this user as see source of page.In addition to this, if user click “Find all releated sources” button,User can see all related source and User can select suitable source as own.Following System Page shown.</p>
 
- <p><a href="https://ibb.co/ihhWNG"><img src="https://thumb.ibb.co/ihhWNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
-
-	   <p><i>Figure-4:  Show Releated The Other Source</i></p>
-
-	<p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
-
-
-
-       <h2>4.ENVIRONMENT</h2>
+ <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
+<p><i>Figure-4:  Show Releated The Other Source</i></p>
+<p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
+## 4.ENVIRONMENT
 	<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
 <h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
 	<p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
@@ -144,16 +138,14 @@ Software Design Document
 	For example, you need to teach the system what is the virüs,crash or somethinh else,for our domain and what is therelationship between these entititws.Traditional technology rolayed only on programming or creating rules to costumize natural language.Now with IBM Watson knowledge studio,you can teach Watson about your specific interest area,faster.</p>
 	<p>Experts in any field can train Watson to acclerate train  you can free any documents used in Watson natural language understanding.Then you can find  the  results to meet your requirements.Knowledge studio creates machine learning model based on your  training Watson can learn  its own  and identify and relationships go beyeond  in these your training.</p>
 <p>We use this model to build content analysis application use in Watson discovery or Watson Explorer.Knowledge studio is used to train Watson identify crirical to stop cyber security attacks.</p>
+## 5. Development Tools
 
-	<h2>5. Development Tools</h2>
+<p>•	Bluemix - IBM Cloud System for use Watson.[3]</p>
+<p>•	Natural Language Understanding.</p>
+<p>•	Watson Knowledge Studio - This tool will use train to Natural Language Understanding tool.</p>
+<p>•	Watson Explorer - This tool will use analytics for unstructured data.</p>
 
-•	Bluemix - IBM Cloud System for use Watson.[3]
-•	Natural Language Understanding.
-•	Watson Knowledge Studio - This tool will use train to Natural Language Understanding tool.
-•	Watson Explorer - This tool will use analytics for unstructured data.
-
-
-  	<h2>6. References</h2>
+## 6. References
 
 <p>[1] Marr, B. “The Rise Of Thinking Machines: How IBM’s Watson Takes On The World”. Forbes</p>
 <p>goo.gl/173y78</p>
