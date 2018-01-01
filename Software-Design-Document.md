@@ -23,8 +23,10 @@ Software Design Document
 <hr></hr>		
 <h3>List of Figures</h3>
 <p>Figure-1: Process of N-gram Tilling</p>
-<p>Figure-2: The 4 general states of Watson</p>
-<p>Figure-3:  Assistant Tools  Use Cases for Searching and happy user</p>
+<p>Figure-2: Search By Question Interface to search answers</p>
+<p>Figure-3:  Releated to Question’s Answer page</p>
+<p>Figure-4:  Show Releated The Other Source</p>
+
 <hr></hr>
    <h2>1.Introduction</h2>
 
