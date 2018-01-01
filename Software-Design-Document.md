@@ -136,7 +136,8 @@ Software Design Document
 
 ## 4.ENVIRONMENT
 
-	<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
+<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
+
 <h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
 
 <p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
