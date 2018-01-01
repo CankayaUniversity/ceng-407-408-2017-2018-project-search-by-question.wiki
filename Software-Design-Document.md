@@ -138,7 +138,8 @@ Software Design Document
 
 	<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
 <h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
-	<p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
+
+<p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
 	<p>Watson Knowledge Studio lets Watson discover meaning full insights in unsuctrucred text without any code.
 	For example, you need to teach the system what is the virüs,crash or somethinh else,for our domain and what is therelationship between these entititws.Traditional technology rolayed only on programming or creating rules to costumize natural language.Now with IBM Watson knowledge studio,you can teach Watson about your specific interest area,faster.</p>
 	<p>Experts in any field can train Watson to acclerate train  you can free any documents used in Watson natural language understanding.Then you can find  the  results to meet your requirements.Knowledge studio creates machine learning model based on your  training Watson can learn  its own  and identify and relationships go beyeond  in these your training.</p>
