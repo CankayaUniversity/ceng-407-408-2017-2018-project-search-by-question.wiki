@@ -122,12 +122,12 @@ Software Design Document
 
 <p><i> Figure-2: Search By Question Interface to search answers</i></p>
 
-	<p>User will find the answer which as question after this,if user need to see the source,user can click “Go to source of answer”  and user can see the another source fort he answer.Following Figure Show the question’s answer and other click button which is “Find all releated sources” that if user need to see another source,user can click this button or link and User can see the diffrent sources.</p>
+<p>User will find the answer which as question after this,if user need to see the source,user can click “Go to source of answer”  and user can see the another source fort he answer.Following Figure Show the question’s answer and other click button which is “Find all releated sources” that if user need to see another source,user can click this button or link and User can see the diffrent sources.</p>
 <p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
 
 <p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
 
-	<p>If user click the “Go to source of answer” button,System Orient related page after this user as see source of page.In addition to this, if user click “Find all releated sources” button,User can see all related source and User can select suitable source as own.Following System Page shown.</p>
+<p>If user click the “Go to source of answer” button,System Orient related page after this user as see source of page.In addition to this, if user click “Find all releated sources” button,User can see all related source and User can select suitable source as own.Following System Page shown.</p>
 
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
@@ -135,6 +135,7 @@ Software Design Document
 <p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
 
 ## 4.ENVIRONMENT
+
 	<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
 <h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
 	<p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
