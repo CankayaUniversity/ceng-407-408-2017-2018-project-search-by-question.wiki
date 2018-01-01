@@ -9,12 +9,12 @@ Software Design Document
 <p>2.1 - Search by Question with IR-based Factoid Questions</p>	
 <p><i>2.1.1 - Question Processing</i></p>
 <p><i><p><i>2.1.1.1. Question Classification</i></p>
-2.1.1.2. Query Formulation</i></p>	
+<p><i>2.1.1.2. Query Formulation</i></p>	
 <p><i>2.1.2 - Passage Retrieval</i></p>	
 <p><i>2.1.3 - Answer Processing</i></p>	
 <p>2.2 - Using Multiple Information Sources: IBM’s Watson</p>
-<p><i>2.1.1 - Question Processing</i></p>2.1.1. How Does Watson Work?</i></p>
-<p><i>2.1.1 - Question Processing</i></p>2.1.2. How Watson Learns?</i></p>	
+<p><i>2.1.1. How Does Watson Work?</i></p>
+<p><i>2.1.2. How Watson Learns?</i></p>	
 <p><b>3 - SEARCH BY QUESTION INTERFACE</p></b>	
 <p><b>4 - ENVIRONMENT</p></b>
 <p>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</p>	
