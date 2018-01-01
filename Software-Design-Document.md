@@ -119,17 +119,21 @@ Software Design Document
 
 
  <p><a href="https://ibb.co/g5BrNG"><img src="https://preview.ibb.co/j3e0Gb/Whats_App_Image_2018_01_01_at_13_51_18.jpg" alt="Whats_App_Image_2018_01_01_at_13_51_18" border="0"></a></p>
+
 <p><i> Figure-2: Search By Question Interface to search answers</i></p>
 
 	<p>User will find the answer which as question after this,if user need to see the source,user can click “Go to source of answer”  and user can see the another source fort he answer.Following Figure Show the question’s answer and other click button which is “Find all releated sources” that if user need to see another source,user can click this button or link and User can see the diffrent sources.</p>
 <p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
-                               <p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
+
+<p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
 
 	<p>If user click the “Go to source of answer” button,System Orient related page after this user as see source of page.In addition to this, if user click “Find all releated sources” button,User can see all related source and User can select suitable source as own.Following System Page shown.</p>
 
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
+
 <p><i>Figure-4:  Show Releated The Other Source</i></p>
 <p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
+
 ## 4.ENVIRONMENT
 	<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
 <h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
@@ -138,6 +142,7 @@ Software Design Document
 	For example, you need to teach the system what is the virüs,crash or somethinh else,for our domain and what is therelationship between these entititws.Traditional technology rolayed only on programming or creating rules to costumize natural language.Now with IBM Watson knowledge studio,you can teach Watson about your specific interest area,faster.</p>
 	<p>Experts in any field can train Watson to acclerate train  you can free any documents used in Watson natural language understanding.Then you can find  the  results to meet your requirements.Knowledge studio creates machine learning model based on your  training Watson can learn  its own  and identify and relationships go beyeond  in these your training.</p>
 <p>We use this model to build content analysis application use in Watson discovery or Watson Explorer.Knowledge studio is used to train Watson identify crirical to stop cyber security attacks.</p>
+
 ## 5. Development Tools
 
 <p>•	Bluemix - IBM Cloud System for use Watson.[3]</p>
