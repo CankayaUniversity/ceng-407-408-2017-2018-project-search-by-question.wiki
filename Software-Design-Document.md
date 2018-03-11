@@ -152,6 +152,7 @@ Software Design Document
 <p>•	Natural Language Understanding.</p>
 <p>•	Watson Knowledge Studio - This tool will use train to Natural Language Understanding tool.</p>
 <p>•	Watson Explorer - This tool will use analytics for unstructured data.</p>
+<p>•	Used Programming Languages: PHP, Nodejs</p>
 
 ## 6. References
 
