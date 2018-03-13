@@ -134,7 +134,13 @@ Software Design Document
 
 <p><i> Figure-2: Search By Question Interface to search answers</i></p>
 
-<p>User will find the answer which as question after this,if user need to see the source,user can click “Go to source of answer”  and user can see the another source fort he answer.Following Figure Show the question’s answer and other click button which is “Find all releated sources” that if user need to see another source,user can click this button or link and User can see the diffrent sources.</p>
+<p>Result screen: This page is accessed when the operation is successful as a result of the checks made in the home. In the content area of this screen there are 1 reply field, a copy button to copy the reply, a share area, a button to display the document where the reply is located, and a button to display all documents related to the reply.
+
+
+1.	Answer field: Field created to show the result. If the result can not be found, a notification is written in this field that we can not find the result. If found, the result is written by itself. 
+2.	Copy button: Used to copy found end result. It is used as an option. Sharing area: The answer is designed for you who share in social media. Usage is optional. Display related document button: This button is used to display the document where the result is. The button directs you to a new page.
+3.	View all documents button: This button is used to display all documents related to the result. The button directs you to a new page.
+</p>
 <p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
 
 <p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
