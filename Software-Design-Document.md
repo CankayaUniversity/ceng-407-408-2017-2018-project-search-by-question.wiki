@@ -145,7 +145,7 @@ Software Design Document
 
 <p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
 
-<p>If user click the “Go to source of answer” button,System Orient related page after this user as see source of page.In addition to this, if user click “Find all releated sources” button,User can see all related source and User can select suitable source as own.Following System Page shown.</p>
+<p>1.	Source of documents page: In this page, the answers to the questions that the user has answered are shown. The number of documents is at least 1 document. For more than 10 relationship documents, pagenation is used. The number of documents about the question and the question asked are shown. Documents are shown separately. Keyword related to the question being asked and results are shown in different colors.</p>
 
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
