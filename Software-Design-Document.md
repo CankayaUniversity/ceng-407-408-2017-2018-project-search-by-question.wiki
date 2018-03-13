@@ -116,7 +116,19 @@ Software Design Document
          <p>When Watson goes to work in a particular field it learns the language, the jargon, and the mode of thought of that domain. Take the term cancer for instance, there are many different types of cancer and each type has different symptoms and treatment. However, those symptoms can also be associated with diseases other than cancer. Treatments can have side effects and affect people differently depending on many factors. Watson evaluate standard of care practices thousands of pages of literature that capture the the best science in the field and from all of that Watson identifies the therapies that offer the best choices for the doctor to consider in their treatment of the patient. With the guidance of human experts Watson collects the knowledge required to have literacy in a particular domain what is called a corpus of knowledge. Collecting a corpus starts with loading the relevant body of literature into Watson. Building the corpus also requires some human intervention to call through the information and discard anything that is out of date poorly regarded or immaterial to the problem domain. Next, the data is pre processed by Watson. Building indices and other metadata that make working with that content more efficient is known as ingestion, at this time Watson may also create a knowledge graph to assist in answering more precise questions.</p> 
 
 <h2>3.SEARCH BY QUESTION INTERFACE</h2>
-<p>We added the functional requirements which is determined SRS(Software Requirements Specification) to design Search By Question. We are designed interface to users. They shall use this interface and users effectively will benefit this system effice.Firstly, we added virtual keyboard for users to use effectively the system. User can also reach keyboard on the screen. Following sytem interface show the some usefull tools. In addition to, you can find answers of your questions with Search by Question after this, system finds appropriate results as rules of 5W 1H.</p>
+<p>The main screen part you see below is divided into 3 parts: header, content and footer. Header and footer fields are fixed and do not show variability. Content is dynamically changing. The system is designed to be responsive. It works in compatible view mode on all devices.
+-	The header section is defaulted to default, but is designed for an option that can be changed as needed.
+-	- Content includes 1 input, 1 logo, 1 search button, 1 virtual keyboard button, 1 modal and spellchecker plugin. 
+1.	Logo: This is the section reserved for the search by question logos. It is fixed on every page.
+2.	İnput: is a text field created for users to write their questions. A sample question is written on the inside 
+        using a placeholder. The character limit for input is 160 characters.
+3.	Search button: It is designed to submit the problem entered in the input field to the system. Optionally, the 
+        enter key can be used.virtual board: It is specially designed for non-keyboard users. By default, it is off by 
+        default.
+4.	Spellchecker: It will be used to display the prompted typos to the user.
+5.	Modal: Possible mistakes are the part designed to show the user.
+         In the footer section, the link element designed to reach the information                       about the application and the name of the search by question. When we click on the link, we are directed to the information about the application.
+</p>
 
  <p><a href="https://ibb.co/g5BrNG"><img src="https://preview.ibb.co/j3e0Gb/Whats_App_Image_2018_01_01_at_13_51_18.jpg" alt="Whats_App_Image_2018_01_01_at_13_51_18" border="0"></a></p>
 
