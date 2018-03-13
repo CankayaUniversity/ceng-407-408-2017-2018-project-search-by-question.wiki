@@ -143,7 +143,7 @@ Software Design Document
 </p>
 <p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
 
-<p><i> Figure-3:  Releated to Question’s Answer page.</i></p>
+<p><i> Figure-3:  Result Page.</i></p>
 
 <p>1.	Source of documents page: In this page, the answers to the questions that the user has answered are shown. The number of documents is at least 1 document. For more than 10 relationship documents, pagenation is used. The number of documents about the question and the question asked are shown. Documents are shown separately. Keyword related to the question being asked and results are shown in different colors.</p>
 
