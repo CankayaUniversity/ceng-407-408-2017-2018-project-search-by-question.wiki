@@ -149,7 +149,7 @@ Software Design Document
 
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
-<p><i>Figure-4:  Show Releated The Other Source</i></p>
+<p><i>Figure-4:  Releated of documents page</i></p>
 <p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
 
 ## 4.ENVIRONMENT
