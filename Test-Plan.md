@@ -58,7 +58,7 @@
 <p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907699">5.2<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Test Cases<span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">. </span><span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">4</span></a></p>
 <p style="text-align: center;"><span style="font-size: 14.0pt;">&nbsp;</span></p>
 <p><span style="font-size: 14.0pt; font-family: 'Times New Roman',serif;">&nbsp;</span></p>
-<h1><a name="_Toc508907671"></a><span style="font-family: 'Arial',sans-serif;">1.<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">INTRODUCTION</span></h1>
+<h1><a name="_Toc508907671"></a><span style="font-family: 'Arial',sans-serif;">1.<span style="font: 7.0pt 'Times New Roman';">&nbsp;</span></span><span style="font-family: 'Arial',sans-serif;">INTRODUCTION</span></h1>
 <h2><a name="_Toc508907672"></a>1.1 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Version Control</h2>
 <table style="border-collapse: collapse; border: none;">
 <tbody>
@@ -142,7 +142,7 @@
 </table>
 <h1 style="text-indent: 0cm; tab-stops: 36.0pt;"><span style="font-family: 'Arial',sans-serif;">&nbsp;</span></h1>
 <p style="line-height: 150%; tab-stops: 14.2pt; text-autospace: none; margin: 5.0pt 0cm 5.0pt 0cm;"><span style="layout-grid-mode: line;">&nbsp;</span></p>
-<h1><a name="_Toc508907676"></a><span style="font-family: 'Arial',sans-serif;">2.<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">FEATURES TO BE TESTED</span></h1>
+<h1><a name="_Toc508907676"></a><span style="font-family: 'Arial',sans-serif;">2.<span style="font: 7.0pt 'Times New Roman';">&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">FEATURES TO BE TESTED</span></h1>
 <p>This section lists and gives a brief description of all the major features to be tested.&nbsp; For each major feature there will be a Test Design Specification added at the end of this document.</p>
 <h2><a name="_Toc508907677"></a>2.1 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Graphical User Interface (GUI)</h2>
 <p style="margin-left: 28.9pt;">GUI contains all component and extensions. This feature will test that all components and extensions are installed and working.</p>
@@ -153,10 +153,10 @@
 <h2><a name="_Toc508907679"></a>2.3 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Backend Services(BS)</h2>
 <p style="text-indent: 1.0cm;">This feature will test all services and connections are working.</p>
 <p style="text-indent: 1.0cm;">&nbsp;</p>
-<h1><a name="_Toc508907680"></a><span style="font-family: 'Arial',sans-serif;">3.<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">FEATURES NOT TO BE TESTED</span></h1>
+<h1><a name="_Toc508907680"></a><span style="font-family: 'Arial',sans-serif;">3.<span style="font: 7.0pt 'Times New Roman';">&nbsp;</span></span><span style="font-family: 'Arial',sans-serif;">FEATURES NOT TO BE TESTED</span></h1>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; There is nothing.</p>
 <p style="text-autospace: none;"><span style="font-family: Times-Roman; color: red;">&nbsp;</span></p>
-<h1><a name="_Toc508907681"></a><span style="font-family: 'Arial',sans-serif;">4.<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">ITEM PASS/FAIL CRITERIA</span></h1>
+<h1><a name="_Toc508907681"></a><span style="font-family: 'Arial',sans-serif;">4.<span style="font: 7.0pt 'Times New Roman';">&nbsp;</span></span><span style="font-family: 'Arial',sans-serif;">ITEM PASS/FAIL CRITERIA</span></h1>
 <h2 style="tab-stops: list 28.9pt;"><a name="_Toc508907682"></a>4.1 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Pass Criteria</h2>
 <p style="text-autospace: none;"><span style="font-family: Times-Roman;">All tests must be completed before the presentation of the project. 100% of the determined features in SRS, SDD and Work Plan Goals document should be implemented.</span></p>
 <h2 style="tab-stops: list 28.9pt;"><a name="_Toc508907683"></a><a name="_Toc262223609"></a>4.2 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Exit Criteria</h2>
@@ -165,7 +165,7 @@
 <li style="text-indent: -18.0pt; text-autospace: none;">70% of correctness of given answer by system</li>
 </ul>
 <p><strong><span style="font-size: 16.0pt; font-family: Times-Roman;">&nbsp;</span></strong></p>
-<h1><a name="_Toc508907684"></a><span style="font-family: 'Arial',sans-serif;">5.<span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">TEST DESIGN SPECIFICATIONS</span></h1>
+<h1><a name="_Toc508907684"></a><span style="font-family: 'Arial',sans-serif;">5.<span style="font: 7.0pt 'Times New Roman';">&nbsp; </span></span><span style="font-family: 'Arial',sans-serif;">TEST DESIGN SPECIFICATIONS</span></h1>
 <h2><a name="_Toc508907685"></a>5.1 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Sub features to be tested</h2>
 <h3><a name="_Toc508907686"></a><span style="font-size: 12.0pt; color: black;">5.1.1 </span>Question Search Button (GUI.QSB)</h3>
 <p style="margin-left: 43.1pt;">This button uses for searching question answers on system.</p>
