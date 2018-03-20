@@ -132,7 +132,7 @@ Software Design Document
 
  <p><a href="https://ibb.co/epOzUc"><img src="https://preview.ibb.co/gPhF2x/main.jpg" alt="main" border="0"></a></p>
 
-<p><i> Figure-2: Main Page</i></p>
+<p><i> Figure-2: Main Page.</i></p>
 
 <p>Result screen: This page is accessed when the operation is successful as a result of the checks made in the home. In the content area of this screen there are 1 reply field, a copy button to copy the reply, a share area, a button to display the document where the reply is located, and a button to display all documents related to the reply.
 
@@ -149,8 +149,7 @@ Software Design Document
 
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
-<p><i>Figure-4:  Releated of documents page</i></p>
-<p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
+<p><i>Figure-4:  Releated of documents page.</i></p>
 
 <a href="https://ibb.co/n9vuec"><img src="https://preview.ibb.co/mbKLKc/not5w1h.jpg" alt="not5w1h" border="0"></a>
 
