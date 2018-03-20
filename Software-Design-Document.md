@@ -130,7 +130,7 @@ Software Design Document
          In the footer section, the link element designed to reach the information                       about the application and the name of the search by question. When we click on the link, we are directed to the information about the application.
 </p>
 
- <p><a href="https://ibb.co/g5BrNG"><img src="https://preview.ibb.co/j3e0Gb/Whats_App_Image_2018_01_01_at_13_51_18.jpg" alt="Whats_App_Image_2018_01_01_at_13_51_18" border="0"></a></p>
+ <p><<a href="https://ibb.co/epOzUc"><img src="https://preview.ibb.co/gPhF2x/main.jpg" alt="main" border="0"></a></p>
 
 <p><i> Figure-2: Main Page</i></p>
 
@@ -141,7 +141,7 @@ Software Design Document
 2.	Copy button: Used to copy found end result. It is used as an option. Sharing area: The answer is designed for you who share in social media. Usage is optional. Display related document button: This button is used to display the document where the result is. The button directs you to a new page.
 3.	View all documents button: This button is used to display all documents related to the result. The button directs you to a new page.
 </p>
-<p><a href="https://ibb.co/bLSWNG"><img src="https://preview.ibb.co/gqWEbb/Whats_App_Image_2018_01_01_at_13_56_10.jpg" alt="Whats_App_Image_2018_01_01_at_13_56_10" border="0"></a></p>
+<p><a href="https://ibb.co/meiBaH"><img src="https://preview.ibb.co/k8rKUc/result.jpg" alt="result" border="0"></a></a></p>
 
 <p><i> Figure-3:  Result Page.</i></p>
 
