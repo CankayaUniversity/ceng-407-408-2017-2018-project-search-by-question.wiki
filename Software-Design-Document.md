@@ -149,7 +149,7 @@ Software Design Document
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
 <p><i>Figure-4:  Releated of documents page.</i></p>
-<p> </p>
+<br/>
 <a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
 <p><i>Figure-5: Sample Modal for Requirements Issue</i></p>
