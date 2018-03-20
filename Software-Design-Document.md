@@ -15,11 +15,9 @@ Software Design Document
 <p>2.2 - Using Multiple Information Sources: IBM’s Watson</p>
 <p><i>2.1.1. How Does Watson Work?</i></p>
 <p><i>2.1.2. How Watson Learns?</i></p>	
-<p><b>3 - SEARCH BY QUESTION INTERFACE</p></b>	
-<p><b>4 - ENVIRONMENT</p></b>
-<p>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</p>	
-<p><b>5 – Development Tools</p></b>	
-<p><b>6 – References</p></b>	
+<p><b>3 - SEARCH BY QUESTION INTERFACE</p></b>		
+<p><b>4 – Development Tools</p></b>	
+<p><b>5 – References</p></b>	
 <hr></hr>		
 <h3>List of Figures</h3>
 <p>Figure-1: Process of N-gram Tilling</p>
@@ -116,18 +114,18 @@ Software Design Document
          <p>When Watson goes to work in a particular field it learns the language, the jargon, and the mode of thought of that domain. Take the term cancer for instance, there are many different types of cancer and each type has different symptoms and treatment. However, those symptoms can also be associated with diseases other than cancer. Treatments can have side effects and affect people differently depending on many factors. Watson evaluate standard of care practices thousands of pages of literature that capture the the best science in the field and from all of that Watson identifies the therapies that offer the best choices for the doctor to consider in their treatment of the patient. With the guidance of human experts Watson collects the knowledge required to have literacy in a particular domain what is called a corpus of knowledge. Collecting a corpus starts with loading the relevant body of literature into Watson. Building the corpus also requires some human intervention to call through the information and discard anything that is out of date poorly regarded or immaterial to the problem domain. Next, the data is pre processed by Watson. Building indices and other metadata that make working with that content more efficient is known as ingestion, at this time Watson may also create a knowledge graph to assist in answering more precise questions.</p> 
 
 <h2>3.SEARCH BY QUESTION INTERFACE</h2>
-<p>The main screen part you see below is divided into 3 parts: header, content and footer. Header and footer fields are fixed and do not show variability. Content is dynamically changing. The system is designed to be responsive. It works in compatible view mode on all devices.
--	The header section is defaulted to default, but is designed for an option that can be changed as needed.
--	- Content includes 1 input, 1 logo, 1 search button, 1 virtual keyboard button, 1 modal and spellchecker plugin. 
-1.	Logo: This is the section reserved for the search by question logos. It is fixed on every page.
-2.	İnput: is a text field created for users to write their questions. A sample question is written on the inside 
-        using a placeholder. The character limit for input is 160 characters.
-3.	Search button: It is designed to submit the problem entered in the input field to the system. Optionally, the 
+<p>The main screen part you see below is divided into 3 parts: header, content and footer. Header and footer fields are fixed and do not show variability. Content is dynamically changing. The system is designed to be responsive. It works in compatible view mode on all devices.</p>
+<p>-	The header section is defaulted to default, but is designed for an option that can be changed as needed.</p>
+<p>-	- Content includes 1 input, 1 logo, 1 search button, 1 virtual keyboard button, 1 modal and spellchecker plugin. </p>
+<p>1.	Logo: This is the section reserved for the search by question logos. It is fixed on every page.</p>
+<p>2.	İnput: is a text field created for users to write their questions. A sample question is written on the inside 
+        using a placeholder. The character limit for input is 160 characters.</p>
+<p>3.	Search button: It is designed to submit the problem entered in the input field to the system. Optionally, the 
         enter key can be used.virtual board: It is specially designed for non-keyboard users. By default, it is off by 
-        default.
-4.	Spellchecker: It will be used to display the prompted typos to the user.
-5.	Modal: Possible mistakes are the part designed to show the user.
-         In the footer section, the link element designed to reach the information                       about the application and the name of the search by question. When we click on the link, we are directed to the information about the application.
+        default.</p>
+<p>4.	Spellchecker: It will be used to display the prompted typos to the user.</p>
+<p>5.	Modal: Possible mistakes are the part designed to show the user.</p>
+         <p>In the footer section, the link element designed to reach the information                       about the application and the name of the search by question. When we click on the link, we are directed to the information about the application.
 </p>
 
  <p><<a href="https://ibb.co/epOzUc"><img src="https://preview.ibb.co/gPhF2x/main.jpg" alt="main" border="0"></a></p>
@@ -152,19 +150,16 @@ Software Design Document
 <p><i>Figure-4:  Releated of documents page</i></p>
 <p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
 
-## 4.ENVIRONMENT
+<a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
-<p>This state is about of Search By Question System’s environment.IBM Watson and Knowlage Studio are important development area for the system.</p>
+<p><i>Figure-5: If asked question is not in 5W1H format</i></p>
 
-<h3>4.1 IBM WATSON AND KNOWLEDGE STUDIO FOR SEARCH BY QUESTION</h3>
+<a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
-<p>It is a very complex  system.Subject matter experts can work together at a  a distance to annote with machine learning  or rules based methods,without having to create on eline  of code. Then apply your new model to solutions built with Watson Discovery Services.	</p>
-	<p>Watson Knowledge Studio lets Watson discover meaning full insights in unsuctrucred text without any code.
-	For example, you need to teach the system what is the virüs,crash or somethinh else,for our domain and what is therelationship between these entititws.Traditional technology rolayed only on programming or creating rules to costumize natural language.Now with IBM Watson knowledge studio,you can teach Watson about your specific interest area,faster.</p>
-	<p>Experts in any field can train Watson to acclerate train  you can free any documents used in Watson natural language understanding.Then you can find  the  results to meet your requirements.Knowledge studio creates machine learning model based on your  training Watson can learn  its own  and identify and relationships go beyeond  in these your training.</p>
-<p>We use this model to build content analysis application use in Watson discovery or Watson Explorer.Knowledge studio is used to train Watson identify crirical to stop cyber security attacks.</p>
+<p><i>Figure-6: If user does not type a question.</i></p>
 
-## 5. Development Tools
+
+## 4. Development Tools
 
 <p>•	Bluemix - IBM Cloud System for use Watson.[3]</p>
 <p>•	Natural Language Understanding.</p>
@@ -172,7 +167,7 @@ Software Design Document
 <p>•	Watson Explorer - This tool will use analytics for unstructured data.</p>
 <p>•	Used Programming Languages: PHP, Nodejs</p>
 
-## 6. References
+## 5. References
 
 <p>[1] Marr, B. “The Rise Of Thinking Machines: How IBM’s Watson Takes On The World”. Forbes</p>
 <p>goo.gl/173y78</p>
