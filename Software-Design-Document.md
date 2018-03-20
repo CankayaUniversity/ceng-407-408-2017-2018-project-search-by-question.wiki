@@ -50,7 +50,7 @@ Software Design Document
 <p>The expected answers depend on kinds of asked questions. System deals with different kinds of questions and require different strategies to detect answers. Thus, following classifies questions on basis of kinds of asked question: factoid (what, where, when, why, who, how), confirmation (is, was, will etc.), hypothetical (what would happen), and also causal (how or why)</p>
          <p>Analysis of one of the significant processes that is used for Search by Question is in the below, with focusing on its application to factoid questions.</p>
 
-       <h2>2. Overall Description</h2>
+       ## 2. Overall Description
 
 <h3>2.1. Search by Question with IR-based Factoid Questions</h3>
          <p>The aim of IR-based search by question is finding short text parts on the Internet or some other collection of documents for answer a question. There are three states of Search by Question with IR-based Factoid Questions: question processing, passage retrieval, answer processing.</p>
@@ -149,7 +149,7 @@ Software Design Document
  <p><a href="https://ibb.co/ihhWNG"><img src="https://preview.ibb.co/fOpBNG/Whats_App_Image_2018_01_01_at_14_09_11.jpg" alt="Whats_App_Image_2018_01_01_at_14_09_11" border="0"></a></p>
 
 <p><i>Figure-4:  Releated of documents page.</i></p>
-
+<p></p>
 <a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
 <p><i>Figure-5: Sample Modal for Requirements Issue</i></p>
