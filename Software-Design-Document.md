@@ -21,9 +21,11 @@ Software Design Document
 <hr></hr>		
 <h3>List of Figures</h3>
 <p>Figure-1: Process of N-gram Tilling</p>
-<p>Figure-2: Search By Question Interface to search answers</p>
-<p>Figure-3:  Releated to Question’s Answer page</p>
+<p>Figure-2: Main Page</p>
+<p>Figure-3:  Result Page</p>
 <p>Figure-4:  Show Releated The Other Source</p>
+<p>Figure-5: If asked question is not in 5W1H format</p>
+<p>Figure-6: If user does not type a question</p>
 
 <hr></hr>
    <h2>1.Introduction</h2>
@@ -128,7 +130,7 @@ Software Design Document
          <p>In the footer section, the link element designed to reach the information                       about the application and the name of the search by question. When we click on the link, we are directed to the information about the application.
 </p>
 
- <p><<a href="https://ibb.co/epOzUc"><img src="https://preview.ibb.co/gPhF2x/main.jpg" alt="main" border="0"></a></p>
+ <p><a href="https://ibb.co/epOzUc"><img src="https://preview.ibb.co/gPhF2x/main.jpg" alt="main" border="0"></a></p>
 
 <p><i> Figure-2: Main Page</i></p>
 
@@ -152,7 +154,7 @@ Software Design Document
 
 <a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
-<p><i>Figure-5: If asked question is not in 5W1H format</i></p>
+<p><i>Figure-5: If asked question is not in 5W1H format.</i></p>
 
 <a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
