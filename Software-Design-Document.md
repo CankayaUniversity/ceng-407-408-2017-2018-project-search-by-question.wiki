@@ -152,7 +152,7 @@ Software Design Document
 <p><i>Figure-4:  Releated of documents page</i></p>
 <p>Above Figures explain Search By Question’s System interfaces and  some tools for using system.</p>
 
-<a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
+<a href="https://ibb.co/n9vuec"><img src="https://preview.ibb.co/mbKLKc/not5w1h.jpg" alt="not5w1h" border="0"></a>
 
 <p><i>Figure-5: If asked question is not in 5W1H format.</i></p>
 
