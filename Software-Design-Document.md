@@ -24,8 +24,7 @@ Software Design Document
 <p>Figure-2: Main Page</p>
 <p>Figure-3:  Result Page</p>
 <p>Figure-4:  Show Releated The Other Source</p>
-<p>Figure-5: If asked question is not in 5W1H format</p>
-<p>Figure-6: If user does not type a question</p>
+<p>Figure-5: Sample Modal for Requirements Issue</p>
 
 <hr></hr>
    <h2>1.Introduction</h2>
@@ -151,13 +150,9 @@ Software Design Document
 
 <p><i>Figure-4:  Releated of documents page.</i></p>
 
-<a href="https://ibb.co/n9vuec"><img src="https://preview.ibb.co/mbKLKc/not5w1h.jpg" alt="not5w1h" border="0"></a>
-
-<p><i>Figure-5: If asked question is not in 5W1H format.</i></p>
-
 <a href="https://ibb.co/iGySXx"><img src="https://preview.ibb.co/ncaVkH/notqformat.jpg" alt="notqformat" border="0"></a>
 
-<p><i>Figure-6: If user does not type a question.</i></p>
+<p><i>Figure-5: Sample Modal for Requirements Issue</i></p>
 
 
 ## 4. Development Tools
