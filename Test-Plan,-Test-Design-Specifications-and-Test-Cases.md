@@ -176,7 +176,7 @@
 <h3><a name="_Toc508907689"></a><span style="font-size: 12.0pt; color: black;">5.1.4 </span>Find All Related Documents(GUI.FARD)</h3>
 <p style="margin-left: 43.1pt;">It shows all related documents with founded answer.</p>
 <h3><a name="_Toc508907690"></a><span style="font-size: 12.0pt; color: black;">5.1.5 </span>Question Input Area (GUI.QIA)</h3>
-<p style="margin-left: 43.1pt;">This area is designed for users to write questions. Character limit of this section is 160.</p>
+<p style="margin-left: 43.1pt;">This area is designed for users to write questions. Lengt of query of this section is 160.</p>
 <h3><a name="_Toc508907691"></a><span style="font-size: 12.0pt; color: black;">5.1.6 </span>Answer Sharing Buttons (GUI.ASB)</h3>
 <p style="margin-left: 43.1pt;">When users get the answer, if they wants to share answer then they can use.</p>
 <h3><a name="_Toc508907692"></a><span style="font-size: 12.0pt; color: black;">5.1.7 </span>Copy Answer Button(GUI.CAB)</h3>
@@ -366,7 +366,7 @@
 <p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">H</span></p>
 </td>
 <td style="border-top: none; border-left: none; border-bottom: solid #DFE2E5 1.0pt; border-right: solid #DFE2E5 1.0pt; padding: 4.5pt 9.75pt 4.5pt 9.75pt;">
-<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">It is text are for store question. Character limit is 160.</span></p>
+<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">It is text are for store question. Length of query is 160.</span></p>
 </td>
 </tr>
 </tbody>
