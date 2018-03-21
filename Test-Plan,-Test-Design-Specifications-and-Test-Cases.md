@@ -29,7 +29,7 @@
 <ol start="2">
 <li style="tab-stops: 24.0pt right dotted 509.75pt;"><a href="#_Toc508907676"> <span style="font-family: 'Arial',sans-serif;">FEATURES TO BE TESTED</span><span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">.. </span><span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">1</span></a></li>
 </ol>
-<p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907677">2.1<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Graphical User Interface (GUI) <span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">1</span></a></p>
+<p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907677">2.1<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Graphical Users Interface (GUI) <span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">1</span></a></p>
 <p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907678">2.2<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Frontend Design (FD) <span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">1</span></a></p>
 <p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907679">2.3<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Backend Services(BS) <span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">2</span></a></p>
 <ol start="3">
@@ -88,7 +88,7 @@
 </table>
 <p>&nbsp;</p>
 <h2><a name="_Toc508907673"></a>1.2 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Overview</h2>
-<p style="text-autospace: none;"><span style="font-family: Times-Roman;">The Search By Question will test the system whether it gives the right answer to the user&rsquo;s question.</span></p>
+<p style="text-autospace: none;"><span style="font-family: Times-Roman;">The Search By Question will test the system whether it gives the right answer to the users&rsquo;s question.</span></p>
 <p style="text-autospace: none;"><span style="font-family: Times-Roman;">&nbsp;</span></p>
 <h2><a name="_Toc508907674"></a>1.3 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Scope</h2>
 <p>&nbsp;This document&nbsp; explains the about of features that will test the criteria.The document shows pass/fail criteria to test and some terminology.</p>
@@ -119,7 +119,7 @@
 <p style="line-height: 150%; margin: 5.0pt 0cm 5.0pt 0cm;"><span style="layout-grid-mode: line;">GUI</span></p>
 </td>
 <td style="width: 320.4pt; border-top: none; border-left: none; border-bottom: solid windowtext 1.0pt; border-right: double windowtext 1.5pt; padding: 0cm 5.4pt 0cm 5.4pt;" width="427">
-<p style="line-height: 150%; margin: 5.0pt 0cm 5.0pt 0cm;"><span style="color: #24292e; background: #F6F8FA;">Graphical User Interface</span></p>
+<p style="line-height: 150%; margin: 5.0pt 0cm 5.0pt 0cm;"><span style="color: #24292e; background: #F6F8FA;">Graphical Users Interface</span></p>
 </td>
 </tr>
 <tr style="page-break-inside: avoid;">
@@ -170,7 +170,7 @@
 <h3><a name="_Toc508907686"></a><span style="font-size: 12.0pt; color: black;">5.1.1 </span>Question Search Button (GUI.QSB)</h3>
 <p style="margin-left: 43.1pt;">This button uses for searching question answers on system.</p>
 <h3><a name="_Toc508907687"></a><span style="font-size: 12.0pt; color: black;">5.1.2 </span>Virtual Keyboard Button (GUI.VKB)</h3>
-<p style="margin-left: 43.1pt;">When users are needed, they use this tool. &nbsp;It is optional, if user don&rsquo;t have any keyboard, user can use.</p>
+<p style="margin-left: 43.1pt;">When users are needed, they use this tool. &nbsp;It is optional, if users don&rsquo;t have any keyboard, users can use.</p>
 <h3><span style="font-size: 12.0pt; color: black;">5.1.3 </span>&nbsp;<a name="_Toc508907688"></a>Go to Source of Document(GUI.GSD)</h3>
 <p style="margin-left: 43.1pt;">It shows related document with founded answer.</p>
 <h3><a name="_Toc508907689"></a><span style="font-size: 12.0pt; color: black;">5.1.4 </span>Find All Related Documents(GUI.FARD)</h3>
@@ -182,9 +182,9 @@
 <h3><a name="_Toc508907692"></a><span style="font-size: 12.0pt; color: black;">5.1.7 </span>Copy Answer Button(GUI.CAB)</h3>
 <p style="margin-left: 35.95pt;">Users need to copy their answer anywhere. It is ease to users.</p>
 <h3><a name="_Toc508907693"></a><span style="font-size: 12.0pt; color: black;">5.1.8 </span>Spell Checker Plugin(GUI.SCP)</h3>
-<p style="margin-left: 35.95pt;">This plugin is designed to show typing errors to the user.</p>
+<p style="margin-left: 35.95pt;">This plugin is designed to show typing errors to the users.</p>
 <h3><a name="_Toc508907694"></a><span style="font-size: 12.0pt; color: black;">5.1.9 </span>Alert Container Component(GUI.ACC)</h3>
-<p style="margin-left: 35.95pt;">This plugin is designed to show the user the errors and warnings that occur.</p>
+<p style="margin-left: 35.95pt;">This plugin is designed to show the users the errors and warnings that occur.</p>
 <h3><a name="_Toc508907695"></a><span style="font-size: 12.0pt; color: black;">5.1.10 </span>Responsive Design(FD.RD)</h3>
 <p style="margin-left: 28.9pt;">The Search By Question interface&nbsp; will be suitable for all devices (for example : pc,smart phones,iPad)</p>
 <h3><a name="_Toc508907696"></a><span style="font-size: 12.0pt; color: black;">5.1.11 </span>Logo(FD.L)</h3>
@@ -296,7 +296,7 @@
 <p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">H</span></p>
 </td>
 <td style="border-top: none; border-left: none; border-bottom: solid #DFE2E5 1.0pt; border-right: solid #DFE2E5 1.0pt; padding: 4.5pt 9.75pt 4.5pt 9.75pt;">
-<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">Select &ldquo;</span>Go to Source of Document<span style="font-family: Helvetica; color: #24292e;">&rdquo; button from result page. After selecting, application redirects user to datasets page and list 1 result.</span></p>
+<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">Select &ldquo;</span>Go to Source of Document<span style="font-family: Helvetica; color: #24292e;">&rdquo; button from result page. After selecting, application redirects users to datasets page and list 1 result.</span></p>
 </td>
 </tr>
 </tbody>
@@ -331,7 +331,7 @@
 <p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">H</span></p>
 </td>
 <td style="width: 288.05pt; border-top: none; border-left: none; border-bottom: solid #DFE2E5 1.0pt; border-right: solid #DFE2E5 1.0pt; padding: 4.5pt 9.75pt 4.5pt 9.75pt;" width="384">
-<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">Select &ldquo;</span>Find All Related Documents<span style="font-family: Helvetica; color: #24292e;">&rdquo; button from result page. After selecting, application redirects user to datasets page and list all related esults.</span></p>
+<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">Select &ldquo;</span>Find All Related Documents<span style="font-family: Helvetica; color: #24292e;">&rdquo; button from result page. After selecting, application redirects users to datasets page and list all related esults.</span></p>
 </td>
 </tr>
 </tbody>
@@ -611,7 +611,7 @@
 <p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">H</span></p>
 </td>
 <td style="border-top: none; border-left: none; border-bottom: solid #DFE2E5 1.0pt; border-right: solid #DFE2E5 1.0pt; padding: 4.5pt 9.75pt 4.5pt 9.75pt;">
-<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">This plugin will work when user start to enter text to QIA. It will check typing errors.</span></p>
+<p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">This plugin will work when users start to enter text to QIA. It will check typing errors.</span></p>
 </td>
 </tr>
 </tbody>
