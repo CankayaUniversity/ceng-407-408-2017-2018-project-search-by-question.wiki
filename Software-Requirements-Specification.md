@@ -133,7 +133,7 @@ Software Requirements Specification
 
 <p>•	Virtual Keyboard.</p>
 <p>•	Question Based Search.</p>
-<p>•	Answer Sharing.</p>
+<p>•	Answer Sharing.(Social Media Sharing Button)</p>
 <p>•	Copy Answer.</p>
 
 
@@ -145,7 +145,7 @@ Software Requirements Specification
 <p>In Assistant Tools Use Case Diagram(Figure 1) explains the basic operations for users. Users are able to use the following functions:</p>
 <p>•	Virtual Keyboard</p>
 <p>•	Question Based Search</p>
-<p>•	Answer Sharing</p>
+<p>•	Answer Sharing.(Social Media Sharing Button)</p>
 <p>•	Copy Answer</p>
 
 <p><b>Initial Step by Step Description:</b></p>
