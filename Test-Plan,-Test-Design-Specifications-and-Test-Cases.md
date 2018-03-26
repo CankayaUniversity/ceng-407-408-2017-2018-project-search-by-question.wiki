@@ -3,6 +3,7 @@
 <p style="text-align: center;"><strong><span style="font-size: 16.0pt;">COMPUTER ENGINEERING DEPARTMENT</span></strong></p>
 <p style="text-align: center;"><strong>&nbsp;</strong></p>
 <p style="text-align: center;"><strong><span style="font-size: 18.0pt;">Test Plan, Test Design Specifications and Test Cases</span></strong></p>
+
 <p style="text-align: center;"><strong>Version 1</strong></p>
 <p style="text-align: center;"><strong>&nbsp;</strong></p>
 <p style="text-align: center;"><strong><span style="font-size: 18.0pt;">CENG 408</span></strong></p>
@@ -58,19 +59,24 @@
 <p style="tab-stops: 44.0pt right dotted 509.75pt;"><a href="#_Toc508907699">5.2<span style="font-family: 'Calibri',sans-serif; color: windowtext; text-decoration: none; text-underline: none;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Test Cases<span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">. </span><span style="color: windowtext; display: none; text-decoration: none; text-underline: none;">4</span></a></p>
 <p style="text-align: center;"><span style="font-size: 14.0pt;">&nbsp;</span></p>
 <p><span style="font-size: 14.0pt; font-family: 'Times New Roman',serif;">&nbsp;</span></p>
+<p>6. Correctness and Performance Test Test</p>
 <h1><a name="_Toc508907671"></a><span style="font-family: 'Arial',sans-serif;">1.<span style="font: 7.0pt 'Times New Roman';">&nbsp;</span></span><span style="font-family: 'Arial',sans-serif;">INTRODUCTION</span></h1>
+
 <h2><a name="_Toc508907672"></a>1.1 <span style="font: 7.0pt 'Times New Roman';">&nbsp;&nbsp; </span>Version Control</h2>
+
 <table style="border-collapse: collapse; border: none;">
 <tbody>
 <tr>
 <td style="width: 85.4pt; border: solid windowtext 1.0pt; padding: 0cm 5.4pt 0cm 5.4pt;" width="114">
 <p style="text-align: center;"><strong>Version No</strong></p>
+
 </td>
 <td style="width: 305.0pt; border: solid windowtext 1.0pt; border-left: none; padding: 0cm 5.4pt 0cm 5.4pt;" width="407">
 <p style="text-align: center;"><strong>Description of Changes</strong></p>
 </td>
 <td style="width: 93.15pt; border: solid windowtext 1.0pt; border-left: none; padding: 0cm 5.4pt 0cm 5.4pt;" width="124">
 <p style="text-align: center;"><strong>Date</strong></p>
+
 </td>
 </tr>
 <tr>
@@ -612,8 +618,13 @@
 </td>
 <td style="border-top: none; border-left: none; border-bottom: solid #DFE2E5 1.0pt; border-right: solid #DFE2E5 1.0pt; padding: 4.5pt 9.75pt 4.5pt 9.75pt;">
 <p style="margin-bottom: 12.0pt;"><span style="font-family: Helvetica; color: #24292e;">This plugin will work when users start to enter text to QIA. It will check typing errors.</span></p>
+
 </td>
+
 </tr>
+
 </tbody>
 </table>
+<h1>6. CORRECTNESS AND PERFORMANCE Test</h1>
+<p>it will be checked how many times the system will serve the same number of users and how long the user will have access to the information specified on the dashboard classified with the Watson tools. </p>
 <p><span style="font-size: 14.0pt; font-family: 'Arial',sans-serif;">&nbsp;</span></p>
